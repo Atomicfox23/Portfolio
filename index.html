@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tsotne | Game Developer Portfolio</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        font-family: "Segoe UI", sans-serif;
+        background: radial-gradient(circle at top left, #0a0a0a, #111);
+        color: #eee;
+        line-height: 1.6;
+        overflow-x: hidden;
+      }
+      header {
+        background: linear-gradient(to right, #111, #1a1a1a);
+        padding: 2rem;
+        text-align: center;
+        box-shadow: 0 0 30px rgba(0, 255, 255, 0.1);
+      }
+      header h1 {
+        font-size: 2.5rem;
+        margin-bottom: 0.5rem;
+        color: #0af;
+        text-shadow: 0 0 10px #0af;
+      }
+      header p {
+        font-size: 1.2rem;
+        color: #aaa;
+      }
+      nav {
+        margin-top: 1rem;
+        display: flex;
+        justify-content: center;
+        gap: 2rem;
+      }
+      nav a {
+        color: #eee;
+        text-decoration: none;
+        padding: 0.5rem 1rem;
+        border-radius: 5px;
+        transition: 0.3s;
+      }
+      nav a:hover {
+        background: #0af;
+        color: #000;
+        box-shadow: 0 0 10px #0af;
+      }
+      section {
+        padding: 3rem 2rem;
+        max-width: 1000px;
+        margin: auto;
+      }
+      section h2 {
+        font-size: 2rem;
+        margin-bottom: 1.5rem;
+        color: #0af;
+        text-shadow: 0 0 8px #0af;
+        border-bottom: 2px solid #0af;
+        display: inline-block;
+      }
+      .project {
+        background: #1e1e1e;
+        margin-bottom: 2rem;
+        padding: 1.5rem;
+        border-radius: 10px;
+        box-shadow: 0 0 20px rgba(0, 255, 255, 0.1);
+        transition: transform 0.3s, box-shadow 0.3s;
+      }
+      .project:hover {
+        transform: scale(1.02);
+        box-shadow: 0 0 25px rgba(0, 255, 255, 0.2);
+      }
+      .project h3 {
+        margin-bottom: 0.5rem;
+        color: #0df;
+        text-shadow: 0 0 6px #0df;
+      }
+      .project p {
+        color: #ccc;
+      }
+      a {
+        color: #0cf;
+      }
+      a:hover {
+        text-decoration: underline;
+      }
+      footer {
+        background: #1a1a1a;
+        text-align: center;
+        padding: 2rem;
+        color: #666;
+        font-size: 0.9rem;
+        box-shadow: 0 -2px 10px rgba(0, 255, 255, 0.05);
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Tsotne Kapanadze</h1>
+      <p>Unity Game Developer | Creative Coder</p>
+      <nav>
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="project">
+        <h3>Master Jumper</h3>
+        <p>
+          A skill-based platformer where precision and timing are key. Jump
+          across dynamic platforms, avoid spikes, and climb as high as you can
+          in this challenging vertical ascent.
+        </p>
+      </div>
+
+      <div class="project">
+        <h3>Top Down Shooter Game</h3>
+        <p>
+          An action-packed game where players fend off waves of enemies using
+          upgradeable weapons. Features include multiple enemy types, power-ups,
+          and satisfying combat mechanics.
+        </p>
+      </div>
+      <div class="project">
+        <h3>ShapeTap</h3>
+        <p>
+          Fast-paced shape-matching game with a clean minimalist aesthetic.
+          Designed for mobile play sessions.
+        </p>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>About Me</h2>
+      <p>
+        I’m Tsotne, a game developer specializing in Unity. I focus on fun
+        gameplay mechanics, fast prototyping, and creating unique interactive
+        experiences. I love experimenting with new game ideas and iterating
+        quickly to bring concepts to life.
+      </p>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Email: tsotne.kapa@gmail.com</p>
+      <p>
+        Itch.io:
+        <a href="https://atomic-fox-dev.itch.io/" target="_blank"
+          >atomic-fox-dev.itch.io</a
+        >
+      </p>
+    </section>
+
+    <footer>
+      <p>&copy; 2025 Tsotne Kapanadze. All rights reserved.</p>
+    </footer>
+  </body>
+</html>
